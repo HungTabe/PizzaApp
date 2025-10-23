@@ -183,10 +183,11 @@ public class LoginActivity extends AppCompatActivity {
     }
     
     /**
-     * Show forgot password message (future feature)
+     * Navigate to forgot password activity
      */
     private void showForgotPasswordMessage() {
-        showError("Tính năng quên mật khẩu sẽ được cập nhật sớm");
+        Intent intent = new Intent(LoginActivity.this, ForgotPasswordActivity.class);
+        startActivity(intent);
     }
     
     /**

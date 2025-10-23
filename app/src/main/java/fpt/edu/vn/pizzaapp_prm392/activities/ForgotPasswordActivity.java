@@ -92,7 +92,7 @@ public class ForgotPasswordActivity extends AppCompatActivity {
         otpGeneratedTime = System.currentTimeMillis();
         
         // Send email
-        new EmailService(email, generatedOTP, email, new EmailService.EmailCallback() {
+        new EmailService(this, email, generatedOTP, email, new EmailService.EmailCallback() {
             @Override
             public void onSuccess() {
                 showSuccess("Mã xác thực đã gửi tới " + email);
